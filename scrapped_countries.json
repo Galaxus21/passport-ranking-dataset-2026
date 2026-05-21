@@ -1,0 +1,4858 @@
+{
+    "countries": [
+        {
+            "code": "AF",
+            "country": "Afghanistan",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 23,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AF_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AF_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AF_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 103,
+                    "visa_free_count": 23
+                }
+            }
+        },
+        {
+            "code": "AL",
+            "country": "Albania",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 121,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AL_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AL_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AL_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 40,
+                    "visa_free_count": 121
+                }
+            }
+        },
+        {
+            "code": "DZ",
+            "country": "Algeria",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 55,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DZ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DZ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DZ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 79,
+                    "visa_free_count": 55
+                }
+            }
+        },
+        {
+            "code": "AO",
+            "country": "Angola",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 48,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AO_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AO_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AO_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 86,
+                    "visa_free_count": 48
+                }
+            }
+        },
+        {
+            "code": "AI",
+            "country": "Anguilla",
+            "has_data": false,
+            "region": "CARIBBEAN",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AI_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AI_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AI_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "AG",
+            "country": "Antigua and Barbuda",
+            "has_data": true,
+            "region": "CARIBBEAN",
+            "visa_free_count": 154,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AG_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AG_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AG_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 22,
+                    "visa_free_count": 154
+                }
+            }
+        },
+        {
+            "code": "AR",
+            "country": "Argentina",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 168,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AR_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AR_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AR_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 15,
+                    "visa_free_count": 168
+                }
+            }
+        },
+        {
+            "code": "AM",
+            "country": "Armenia",
+            "has_data": true,
+            "region": "MIDDLE EAST",
+            "visa_free_count": 64,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AM_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AM_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AM_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 71,
+                    "visa_free_count": 64
+                }
+            }
+        },
+        {
+            "code": "AW",
+            "country": "Aruba",
+            "has_data": false,
+            "region": "CARIBBEAN",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AW_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AW_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AW_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "AU",
+            "country": "Australia",
+            "has_data": true,
+            "region": "OCEANIA",
+            "visa_free_count": 182,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AU_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AU_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AU_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 7,
+                    "visa_free_count": 182
+                }
+            }
+        },
+        {
+            "code": "AT",
+            "country": "Austria",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 184,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AT_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AT_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AT_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 5,
+                    "visa_free_count": 184
+                }
+            }
+        },
+        {
+            "code": "AZ",
+            "country": "Azerbaijan",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 67,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AZ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AZ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AZ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 68,
+                    "visa_free_count": 67
+                }
+            }
+        },
+        {
+            "code": "BS",
+            "country": "The Bahamas",
+            "has_data": true,
+            "region": "CARIBBEAN",
+            "visa_free_count": 158,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BS_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BS_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BS_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 18,
+                    "visa_free_count": 158
+                }
+            }
+        },
+        {
+            "code": "BH",
+            "country": "Bahrain",
+            "has_data": true,
+            "region": "MIDDLE EAST",
+            "visa_free_count": 87,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BH_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BH_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BH_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 52,
+                    "visa_free_count": 87
+                }
+            }
+        },
+        {
+            "code": "BD",
+            "country": "Bangladesh",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 36,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BD_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BD_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BD_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 96,
+                    "visa_free_count": 36
+                }
+            }
+        },
+        {
+            "code": "BB",
+            "country": "Barbados",
+            "has_data": true,
+            "region": "CARIBBEAN",
+            "visa_free_count": 163,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BB_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BB_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BB_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 17,
+                    "visa_free_count": 163
+                }
+            }
+        },
+        {
+            "code": "BY",
+            "country": "Belarus",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 77,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BY_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BY_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BY_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 59,
+                    "visa_free_count": 77
+                }
+            }
+        },
+        {
+            "code": "BE",
+            "country": "Belgium",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 185,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BE_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BE_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BE_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 4,
+                    "visa_free_count": 185
+                }
+            }
+        },
+        {
+            "code": "BZ",
+            "country": "Belize",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 100,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BZ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BZ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BZ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 47,
+                    "visa_free_count": 100
+                }
+            }
+        },
+        {
+            "code": "BJ",
+            "country": "Benin",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 65,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BJ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BJ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BJ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 70,
+                    "visa_free_count": 65
+                }
+            }
+        },
+        {
+            "code": "BM",
+            "country": "Bermuda",
+            "has_data": false,
+            "region": "AMERICAS",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BM_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BM_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BM_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "BT",
+            "country": "Bhutan",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 47,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BT_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BT_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BT_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 87,
+                    "visa_free_count": 47
+                }
+            }
+        },
+        {
+            "code": "BO",
+            "country": "Bolivia",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 77,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BO_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BO_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BO_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 59,
+                    "visa_free_count": 77
+                }
+            }
+        },
+        {
+            "code": "BQ",
+            "country": "Bonaire; St. Eustatius and Saba",
+            "has_data": false,
+            "region": "CARIBBEAN",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BQ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BQ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BQ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "BA",
+            "country": "Bosnia and Herzegovina",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 121,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BA_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BA_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BA_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 40,
+                    "visa_free_count": 121
+                }
+            }
+        },
+        {
+            "code": "BW",
+            "country": "Botswana",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 81,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BW_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BW_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BW_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 57,
+                    "visa_free_count": 81
+                }
+            }
+        },
+        {
+            "code": "BR",
+            "country": "Brazil",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 168,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BR_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BR_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BR_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 15,
+                    "visa_free_count": 168
+                }
+            }
+        },
+        {
+            "code": "BN",
+            "country": "Brunei",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 163,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BN_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BN_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BN_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 17,
+                    "visa_free_count": 163
+                }
+            }
+        },
+        {
+            "code": "BG",
+            "country": "Bulgaria",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 177,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BG_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BG_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BG_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 11,
+                    "visa_free_count": 177
+                }
+            }
+        },
+        {
+            "code": "BF",
+            "country": "Burkina Faso",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 56,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BF_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BF_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BF_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 78,
+                    "visa_free_count": 56
+                }
+            }
+        },
+        {
+            "code": "BI",
+            "country": "Burundi",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 48,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BI_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BI_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/BI_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 86,
+                    "visa_free_count": 48
+                }
+            }
+        },
+        {
+            "code": "KH",
+            "country": "Cambodia",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 47,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KH_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KH_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KH_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 87,
+                    "visa_free_count": 47
+                }
+            }
+        },
+        {
+            "code": "CM",
+            "country": "Cameroon",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 47,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CM_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CM_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CM_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 87,
+                    "visa_free_count": 47
+                }
+            }
+        },
+        {
+            "code": "CA",
+            "country": "Canada",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 182,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CA_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CA_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CA_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 7,
+                    "visa_free_count": 182
+                }
+            }
+        },
+        {
+            "code": "CV",
+            "country": "Cape Verde Islands",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 63,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CV_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CV_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CV_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 72,
+                    "visa_free_count": 63
+                }
+            }
+        },
+        {
+            "code": "KY",
+            "country": "Cayman Islands",
+            "has_data": false,
+            "region": "CARIBBEAN",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KY_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KY_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KY_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": []
+        },
+        {
+            "code": "CF",
+            "country": "Central African Republic",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 48,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CF_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CF_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CF_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 86,
+                    "visa_free_count": 48
+                }
+            }
+        },
+        {
+            "code": "TD",
+            "country": "Chad",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 51,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TD_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TD_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TD_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 83,
+                    "visa_free_count": 51
+                }
+            }
+        },
+        {
+            "code": "CL",
+            "country": "Chile",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 174,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CL_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CL_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CL_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 13,
+                    "visa_free_count": 174
+                }
+            }
+        },
+        {
+            "code": "CN",
+            "country": "China",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 82,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CN_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CN_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CN_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 56,
+                    "visa_free_count": 82
+                }
+            }
+        },
+        {
+            "code": "CO",
+            "country": "Colombia",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 130,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CO_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CO_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CO_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 34,
+                    "visa_free_count": 130
+                }
+            }
+        },
+        {
+            "code": "KM",
+            "country": "Comoro Islands",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 50,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KM_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KM_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KM_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 84,
+                    "visa_free_count": 50
+                }
+            }
+        },
+        {
+            "code": "CG",
+            "country": "Congo (Rep.)",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 46,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CG_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CG_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CG_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 88,
+                    "visa_free_count": 46
+                }
+            }
+        },
+        {
+            "code": "CD",
+            "country": "Congo (Dem. Rep.)",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 43,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CD_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CD_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CD_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 91,
+                    "visa_free_count": 43
+                }
+            }
+        },
+        {
+            "code": "CK",
+            "country": "Cook Islands",
+            "has_data": false,
+            "region": "OCEANIA",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CK_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CK_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CK_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "CR",
+            "country": "Costa Rica",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 148,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CR_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CR_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CR_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 24,
+                    "visa_free_count": 148
+                }
+            }
+        },
+        {
+            "code": "CI",
+            "country": "Côte d'Ivoire",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 55,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CI_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CI_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CI_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 79,
+                    "visa_free_count": 55
+                }
+            }
+        },
+        {
+            "code": "HR",
+            "country": "Croatia",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 181,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/HR_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/HR_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/HR_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 8,
+                    "visa_free_count": 181
+                }
+            }
+        },
+        {
+            "code": "CU",
+            "country": "Cuba",
+            "has_data": true,
+            "region": "CARIBBEAN",
+            "visa_free_count": 56,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CU_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CU_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CU_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 78,
+                    "visa_free_count": 56
+                }
+            }
+        },
+        {
+            "code": "CW",
+            "country": "Curacao",
+            "has_data": false,
+            "region": "CARIBBEAN",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CW_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CW_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CW_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "CY",
+            "country": "Cyprus",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 174,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CY_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CY_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CY_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 13,
+                    "visa_free_count": 174
+                }
+            }
+        },
+        {
+            "code": "CZ",
+            "country": "Czechia",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 182,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CZ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CZ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CZ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 7,
+                    "visa_free_count": 182
+                }
+            }
+        },
+        {
+            "code": "DK",
+            "country": "Denmark",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 185,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DK_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DK_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DK_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 4,
+                    "visa_free_count": 185
+                }
+            }
+        },
+        {
+            "code": "DJ",
+            "country": "Djibouti",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 45,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DJ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DJ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DJ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 89,
+                    "visa_free_count": 45
+                }
+            }
+        },
+        {
+            "code": "DM",
+            "country": "Dominica",
+            "has_data": true,
+            "region": "CARIBBEAN",
+            "visa_free_count": 145,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DM_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DM_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DM_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 26,
+                    "visa_free_count": 145
+                }
+            }
+        },
+        {
+            "code": "DO",
+            "country": "Dominican Republic",
+            "has_data": true,
+            "region": "CARIBBEAN",
+            "visa_free_count": 71,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DO_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DO_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DO_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 64,
+                    "visa_free_count": 71
+                }
+            }
+        },
+        {
+            "code": "EC",
+            "country": "Ecuador",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 93,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/EC_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/EC_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/EC_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 49,
+                    "visa_free_count": 93
+                }
+            }
+        },
+        {
+            "code": "EG",
+            "country": "Egypt",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 49,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/EG_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/EG_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/EG_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 85,
+                    "visa_free_count": 49
+                }
+            }
+        },
+        {
+            "code": "SV",
+            "country": "El Salvador",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 131,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SV_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SV_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SV_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 33,
+                    "visa_free_count": 131
+                }
+            }
+        },
+        {
+            "code": "GQ",
+            "country": "Equatorial Guinea",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 52,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GQ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GQ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GQ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 82,
+                    "visa_free_count": 52
+                }
+            }
+        },
+        {
+            "code": "ER",
+            "country": "Eritrea",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 38,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ER_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ER_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ER_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 95,
+                    "visa_free_count": 38
+                }
+            }
+        },
+        {
+            "code": "EE",
+            "country": "Estonia",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 181,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/EE_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/EE_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/EE_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 8,
+                    "visa_free_count": 181
+                }
+            }
+        },
+        {
+            "code": "ET",
+            "country": "Ethiopia",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 42,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ET_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ET_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ET_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 92,
+                    "visa_free_count": 42
+                }
+            }
+        },
+        {
+            "code": "FK",
+            "country": "Falkland Islands",
+            "has_data": false,
+            "region": "AMERICAS",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FK_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FK_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FK_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "FJ",
+            "country": "Fiji",
+            "has_data": true,
+            "region": "OCEANIA",
+            "visa_free_count": 87,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FJ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FJ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FJ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 52,
+                    "visa_free_count": 87
+                }
+            }
+        },
+        {
+            "code": "FI",
+            "country": "Finland",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 185,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FI_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FI_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FI_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 4,
+                    "visa_free_count": 185
+                }
+            }
+        },
+        {
+            "code": "FR",
+            "country": "France",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 185,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FR_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FR_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FR_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 4,
+                    "visa_free_count": 185
+                }
+            }
+        },
+        {
+            "code": "GF",
+            "country": "French Guiana",
+            "has_data": false,
+            "region": "AMERICAS",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GF_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GF_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GF_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "PF",
+            "country": "French Polynesia",
+            "has_data": false,
+            "region": "OCEANIA",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PF_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PF_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PF_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "FW",
+            "country": "French West Indies",
+            "has_data": false,
+            "region": "CARIBBEAN",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FW_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FW_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FW_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "GA",
+            "country": "Gabon",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 55,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GA_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GA_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GA_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 79,
+                    "visa_free_count": 55
+                }
+            }
+        },
+        {
+            "code": "GM",
+            "country": "The Gambia",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 68,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GM_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GM_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GM_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 67,
+                    "visa_free_count": 68
+                }
+            }
+        },
+        {
+            "code": "GE",
+            "country": "Georgia",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 120,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GE_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GE_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GE_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 41,
+                    "visa_free_count": 120
+                }
+            }
+        },
+        {
+            "code": "DE",
+            "country": "Germany",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 185,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DE_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DE_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/DE_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 4,
+                    "visa_free_count": 185
+                }
+            }
+        },
+        {
+            "code": "GH",
+            "country": "Ghana",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 67,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GH_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GH_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GH_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 68,
+                    "visa_free_count": 67
+                }
+            }
+        },
+        {
+            "code": "GI",
+            "country": "Gibraltar",
+            "has_data": false,
+            "region": "EUROPE",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GI_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GI_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GI_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "GR",
+            "country": "Greece",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 184,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GR_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GR_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GR_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 5,
+                    "visa_free_count": 184
+                }
+            }
+        },
+        {
+            "code": "GD",
+            "country": "Grenada",
+            "has_data": true,
+            "region": "CARIBBEAN",
+            "visa_free_count": 147,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GD_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GD_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GD_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 25,
+                    "visa_free_count": 147
+                }
+            }
+        },
+        {
+            "code": "GU",
+            "country": "Guam",
+            "has_data": false,
+            "region": "OCEANIA",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GU_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GU_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GU_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "GT",
+            "country": "Guatemala",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 132,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GT_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GT_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GT_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 32,
+                    "visa_free_count": 132
+                }
+            }
+        },
+        {
+            "code": "GN",
+            "country": "Guinea",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 52,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GN_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GN_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GN_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 82,
+                    "visa_free_count": 52
+                }
+            }
+        },
+        {
+            "code": "GW",
+            "country": "Guinea-Bissau",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 50,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GW_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GW_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GW_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 84,
+                    "visa_free_count": 50
+                }
+            }
+        },
+        {
+            "code": "GY",
+            "country": "Guyana",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 88,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GY_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GY_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GY_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 51,
+                    "visa_free_count": 88
+                }
+            }
+        },
+        {
+            "code": "HT",
+            "country": "Haiti",
+            "has_data": true,
+            "region": "CARIBBEAN",
+            "visa_free_count": 49,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/HT_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/HT_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/HT_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 85,
+                    "visa_free_count": 49
+                }
+            }
+        },
+        {
+            "code": "HN",
+            "country": "Honduras",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 129,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/HN_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/HN_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/HN_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 35,
+                    "visa_free_count": 129
+                }
+            }
+        },
+        {
+            "code": "HK",
+            "country": "Hong Kong (SAR China)",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 174,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/HK_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/HK_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/HK_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 13,
+                    "visa_free_count": 174
+                }
+            }
+        },
+        {
+            "code": "HU",
+            "country": "Hungary",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 183,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/HU_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/HU_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/HU_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 6,
+                    "visa_free_count": 183
+                }
+            }
+        },
+        {
+            "code": "IS",
+            "country": "Iceland",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 179,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IS_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IS_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IS_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 10,
+                    "visa_free_count": 179
+                }
+            }
+        },
+        {
+            "code": "IN",
+            "country": "India",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 56,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IN_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IN_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IN_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 78,
+                    "visa_free_count": 56
+                }
+            }
+        },
+        {
+            "code": "ID",
+            "country": "Indonesia",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 70,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ID_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ID_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ID_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 65,
+                    "visa_free_count": 70
+                }
+            }
+        },
+        {
+            "code": "IR",
+            "country": "Iran",
+            "has_data": true,
+            "region": "MIDDLE EAST",
+            "visa_free_count": 38,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IR_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IR_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IR_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 95,
+                    "visa_free_count": 38
+                }
+            }
+        },
+        {
+            "code": "IQ",
+            "country": "Iraq",
+            "has_data": true,
+            "region": "MIDDLE EAST",
+            "visa_free_count": 29,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IQ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IQ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IQ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 101,
+                    "visa_free_count": 29
+                }
+            }
+        },
+        {
+            "code": "IE",
+            "country": "Ireland",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 185,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IE_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IE_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IE_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 4,
+                    "visa_free_count": 185
+                }
+            }
+        },
+        {
+            "code": "IL",
+            "country": "Israel",
+            "has_data": true,
+            "region": "MIDDLE EAST",
+            "visa_free_count": 166,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IL_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IL_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IL_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 16,
+                    "visa_free_count": 166
+                }
+            }
+        },
+        {
+            "code": "IT",
+            "country": "Italy",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 185,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IT_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IT_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/IT_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 4,
+                    "visa_free_count": 185
+                }
+            }
+        },
+        {
+            "code": "JM",
+            "country": "Jamaica",
+            "has_data": true,
+            "region": "CARIBBEAN",
+            "visa_free_count": 85,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/JM_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/JM_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/JM_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 54,
+                    "visa_free_count": 85
+                }
+            }
+        },
+        {
+            "code": "JP",
+            "country": "Japan",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 187,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/JP_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/JP_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/JP_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 2,
+                    "visa_free_count": 187
+                }
+            }
+        },
+        {
+            "code": "JO",
+            "country": "Jordan",
+            "has_data": true,
+            "region": "MIDDLE EAST",
+            "visa_free_count": 49,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/JO_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/JO_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/JO_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 85,
+                    "visa_free_count": 49
+                }
+            }
+        },
+        {
+            "code": "KZ",
+            "country": "Kazakhstan",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 78,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KZ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KZ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KZ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 58,
+                    "visa_free_count": 78
+                }
+            }
+        },
+        {
+            "code": "KE",
+            "country": "Kenya",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 69,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KE_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KE_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KE_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 66,
+                    "visa_free_count": 69
+                }
+            }
+        },
+        {
+            "code": "KI",
+            "country": "Kiribati",
+            "has_data": true,
+            "region": "OCEANIA",
+            "visa_free_count": 122,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KI_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KI_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KI_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 39,
+                    "visa_free_count": 122
+                }
+            }
+        },
+        {
+            "code": "XK",
+            "country": "Kosovo",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 81,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/XK_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/XK_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/XK_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 57,
+                    "visa_free_count": 81
+                }
+            }
+        },
+        {
+            "code": "KW",
+            "country": "Kuwait",
+            "has_data": true,
+            "region": "MIDDLE EAST",
+            "visa_free_count": 96,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KW_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KW_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KW_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 48,
+                    "visa_free_count": 96
+                }
+            }
+        },
+        {
+            "code": "KG",
+            "country": "Kyrgyzstan",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 59,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KG_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KG_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KG_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 75,
+                    "visa_free_count": 59
+                }
+            }
+        },
+        {
+            "code": "LA",
+            "country": "Laos",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 45,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LA_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LA_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LA_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 89,
+                    "visa_free_count": 45
+                }
+            }
+        },
+        {
+            "code": "LV",
+            "country": "Latvia",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 182,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LV_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LV_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LV_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 7,
+                    "visa_free_count": 182
+                }
+            }
+        },
+        {
+            "code": "LB",
+            "country": "Lebanon",
+            "has_data": true,
+            "region": "MIDDLE EAST",
+            "visa_free_count": 42,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LB_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LB_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LB_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 92,
+                    "visa_free_count": 42
+                }
+            }
+        },
+        {
+            "code": "LS",
+            "country": "Lesotho",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 73,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LS_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LS_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LS_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 63,
+                    "visa_free_count": 73
+                }
+            }
+        },
+        {
+            "code": "LR",
+            "country": "Liberia",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 49,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LR_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LR_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LR_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 85,
+                    "visa_free_count": 49
+                }
+            }
+        },
+        {
+            "code": "LY",
+            "country": "Libya",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 39,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LY_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LY_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LY_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 94,
+                    "visa_free_count": 39
+                }
+            }
+        },
+        {
+            "code": "LT",
+            "country": "Lithuania",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 180,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LT_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LT_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LT_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 9,
+                    "visa_free_count": 180
+                }
+            }
+        },
+        {
+            "code": "LU",
+            "country": "Luxembourg",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 185,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LU_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LU_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LU_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 4,
+                    "visa_free_count": 185
+                }
+            }
+        },
+        {
+            "code": "MO",
+            "country": "Macao (SAR China)",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 141,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MO_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MO_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MO_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 29,
+                    "visa_free_count": 141
+                }
+            }
+        },
+        {
+            "code": "MK",
+            "country": "North Macedonia",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 126,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MK_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MK_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MK_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 37,
+                    "visa_free_count": 126
+                }
+            }
+        },
+        {
+            "code": "MG",
+            "country": "Madagascar",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 55,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MG_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MG_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MG_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 79,
+                    "visa_free_count": 55
+                }
+            }
+        },
+        {
+            "code": "MW",
+            "country": "Malawi",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 70,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MW_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MW_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MW_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 65,
+                    "visa_free_count": 70
+                }
+            }
+        },
+        {
+            "code": "MY",
+            "country": "Malaysia",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 183,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MY_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MY_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MY_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 6,
+                    "visa_free_count": 183
+                }
+            }
+        },
+        {
+            "code": "MV",
+            "country": "Maldives",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 92,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MV_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MV_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MV_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 50,
+                    "visa_free_count": 92
+                }
+            }
+        },
+        {
+            "code": "ML",
+            "country": "Mali",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 53,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ML_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ML_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ML_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 81,
+                    "visa_free_count": 53
+                }
+            }
+        },
+        {
+            "code": "MT",
+            "country": "Malta",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 184,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MT_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MT_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MT_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 5,
+                    "visa_free_count": 184
+                }
+            }
+        },
+        {
+            "code": "MH",
+            "country": "Marshall Islands",
+            "has_data": true,
+            "region": "OCEANIA",
+            "visa_free_count": 127,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MH_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MH_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MH_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 36,
+                    "visa_free_count": 127
+                }
+            }
+        },
+        {
+            "code": "MR",
+            "country": "Mauritania",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 55,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MR_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MR_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MR_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 79,
+                    "visa_free_count": 55
+                }
+            }
+        },
+        {
+            "code": "MU",
+            "country": "Mauritius",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 147,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MU_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MU_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MU_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 25,
+                    "visa_free_count": 147
+                }
+            }
+        },
+        {
+            "code": "YT",
+            "country": "Mayotte",
+            "has_data": false,
+            "region": "AFRICA",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/YT_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/YT_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/YT_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "MX",
+            "country": "Mexico",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 156,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MX_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MX_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MX_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 20,
+                    "visa_free_count": 156
+                }
+            }
+        },
+        {
+            "code": "FM",
+            "country": "Micronesia",
+            "has_data": true,
+            "region": "OCEANIA",
+            "visa_free_count": 120,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FM_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FM_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FM_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 41,
+                    "visa_free_count": 120
+                }
+            }
+        },
+        {
+            "code": "MD",
+            "country": "Moldova",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 119,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MD_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MD_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MD_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 42,
+                    "visa_free_count": 119
+                }
+            }
+        },
+        {
+            "code": "MN",
+            "country": "Mongolia",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 64,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MN_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MN_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MN_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 71,
+                    "visa_free_count": 64
+                }
+            }
+        },
+        {
+            "code": "ME",
+            "country": "Montenegro",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 126,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ME_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ME_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ME_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 37,
+                    "visa_free_count": 126
+                }
+            }
+        },
+        {
+            "code": "MS",
+            "country": "Montserrat",
+            "has_data": false,
+            "region": "CARIBBEAN",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MS_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MS_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MS_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "MA",
+            "country": "Morocco",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 71,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MA_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MA_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MA_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 64,
+                    "visa_free_count": 71
+                }
+            }
+        },
+        {
+            "code": "MZ",
+            "country": "Mozambique",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 59,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MZ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MZ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MZ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 75,
+                    "visa_free_count": 59
+                }
+            }
+        },
+        {
+            "code": "MM",
+            "country": "Myanmar",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 43,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MM_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MM_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MM_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 91,
+                    "visa_free_count": 43
+                }
+            }
+        },
+        {
+            "code": "NA",
+            "country": "Namibia",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 74,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NA_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NA_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NA_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 62,
+                    "visa_free_count": 74
+                }
+            }
+        },
+        {
+            "code": "NR",
+            "country": "Nauru",
+            "has_data": true,
+            "region": "OCEANIA",
+            "visa_free_count": 86,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NR_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NR_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NR_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 53,
+                    "visa_free_count": 86
+                }
+            }
+        },
+        {
+            "code": "NP",
+            "country": "Nepal",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 35,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NP_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NP_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NP_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 97,
+                    "visa_free_count": 35
+                }
+            }
+        },
+        {
+            "code": "NL",
+            "country": "Netherlands",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 185,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NL_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NL_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NL_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 4,
+                    "visa_free_count": 185
+                }
+            }
+        },
+        {
+            "code": "NC",
+            "country": "New Caledonia",
+            "has_data": false,
+            "region": "OCEANIA",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NC_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NC_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NC_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "NZ",
+            "country": "New Zealand",
+            "has_data": true,
+            "region": "OCEANIA",
+            "visa_free_count": 182,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NZ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NZ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NZ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 7,
+                    "visa_free_count": 182
+                }
+            }
+        },
+        {
+            "code": "NI",
+            "country": "Nicaragua",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 125,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NI_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NI_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NI_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 38,
+                    "visa_free_count": 125
+                }
+            }
+        },
+        {
+            "code": "NE",
+            "country": "Niger",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 54,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NE_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NE_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NE_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 80,
+                    "visa_free_count": 54
+                }
+            }
+        },
+        {
+            "code": "NG",
+            "country": "Nigeria",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 44,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NG_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NG_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NG_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 90,
+                    "visa_free_count": 44
+                }
+            }
+        },
+        {
+            "code": "KP",
+            "country": "North Korea",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 35,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KP_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KP_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KP_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 97,
+                    "visa_free_count": 35
+                }
+            }
+        },
+        {
+            "code": "NU",
+            "country": "Niue",
+            "has_data": false,
+            "region": "OCEANIA",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NU_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NU_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NU_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "MP",
+            "country": "Northern Mariana Islands",
+            "has_data": false,
+            "region": "OCEANIA",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MP_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MP_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MP_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "NO",
+            "country": "Norway",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 185,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NO_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NO_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/NO_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 4,
+                    "visa_free_count": 185
+                }
+            }
+        },
+        {
+            "code": "OM",
+            "country": "Oman",
+            "has_data": true,
+            "region": "MIDDLE EAST",
+            "visa_free_count": 84,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/OM_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/OM_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/OM_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 55,
+                    "visa_free_count": 84
+                }
+            }
+        },
+        {
+            "code": "PK",
+            "country": "Pakistan",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 30,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PK_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PK_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PK_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 100,
+                    "visa_free_count": 30
+                }
+            }
+        },
+        {
+            "code": "PW",
+            "country": "Palau Islands",
+            "has_data": true,
+            "region": "OCEANIA",
+            "visa_free_count": 120,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PW_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PW_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PW_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 41,
+                    "visa_free_count": 120
+                }
+            }
+        },
+        {
+            "code": "PA",
+            "country": "Panama",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 147,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PA_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PA_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PA_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 25,
+                    "visa_free_count": 147
+                }
+            }
+        },
+        {
+            "code": "PG",
+            "country": "Papua New Guinea",
+            "has_data": true,
+            "region": "OCEANIA",
+            "visa_free_count": 84,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PG_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PG_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PG_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 55,
+                    "visa_free_count": 84
+                }
+            }
+        },
+        {
+            "code": "PY",
+            "country": "Paraguay",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 145,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PY_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PY_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PY_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 26,
+                    "visa_free_count": 145
+                }
+            }
+        },
+        {
+            "code": "PE",
+            "country": "Peru",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 141,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PE_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PE_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PE_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 29,
+                    "visa_free_count": 141
+                }
+            }
+        },
+        {
+            "code": "PH",
+            "country": "Philippines",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 65,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PH_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PH_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PH_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 70,
+                    "visa_free_count": 65
+                }
+            }
+        },
+        {
+            "code": "PL",
+            "country": "Poland",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 183,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PL_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PL_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PL_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 6,
+                    "visa_free_count": 183
+                }
+            }
+        },
+        {
+            "code": "PT",
+            "country": "Portugal",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 184,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PT_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PT_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PT_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 5,
+                    "visa_free_count": 184
+                }
+            }
+        },
+        {
+            "code": "PR",
+            "country": "Puerto Rico",
+            "has_data": false,
+            "region": "CARIBBEAN",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PR_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PR_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PR_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "QA",
+            "country": "Qatar",
+            "has_data": true,
+            "region": "MIDDLE EAST",
+            "visa_free_count": 112,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/QA_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/QA_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/QA_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 46,
+                    "visa_free_count": 112
+                }
+            }
+        },
+        {
+            "code": "RE",
+            "country": "Reunion",
+            "has_data": false,
+            "region": "AFRICA",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/RE_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/RE_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/RE_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "RO",
+            "country": "Romania",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 177,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/RO_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/RO_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/RO_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 11,
+                    "visa_free_count": 177
+                }
+            }
+        },
+        {
+            "code": "RU",
+            "country": "Russian Federation",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 114,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/RU_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/RU_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/RU_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 44,
+                    "visa_free_count": 114
+                }
+            }
+        },
+        {
+            "code": "RW",
+            "country": "Rwanda",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 67,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/RW_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/RW_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/RW_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 68,
+                    "visa_free_count": 67
+                }
+            }
+        },
+        {
+            "code": "WS",
+            "country": "Samoa",
+            "has_data": true,
+            "region": "OCEANIA",
+            "visa_free_count": 129,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/WS_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/WS_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/WS_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 35,
+                    "visa_free_count": 129
+                }
+            }
+        },
+        {
+            "code": "AS",
+            "country": "American Samoa",
+            "has_data": false,
+            "region": "OCEANIA",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AS_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AS_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AS_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "ST",
+            "country": "São Tomé and Príncipe",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 58,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ST_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ST_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ST_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 76,
+                    "visa_free_count": 58
+                }
+            }
+        },
+        {
+            "code": "SA",
+            "country": "Saudi Arabia",
+            "has_data": true,
+            "region": "MIDDLE EAST",
+            "visa_free_count": 88,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SA_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SA_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SA_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 51,
+                    "visa_free_count": 88
+                }
+            }
+        },
+        {
+            "code": "SN",
+            "country": "Senegal",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 56,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SN_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SN_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SN_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 78,
+                    "visa_free_count": 56
+                }
+            }
+        },
+        {
+            "code": "RS",
+            "country": "Serbia",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 135,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/RS_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/RS_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/RS_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 30,
+                    "visa_free_count": 135
+                }
+            }
+        },
+        {
+            "code": "SC",
+            "country": "Seychelles",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 154,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SC_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SC_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SC_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 22,
+                    "visa_free_count": 154
+                }
+            }
+        },
+        {
+            "code": "SL",
+            "country": "Sierra Leone",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 62,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SL_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SL_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SL_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 73,
+                    "visa_free_count": 62
+                }
+            }
+        },
+        {
+            "code": "SG",
+            "country": "Singapore",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 192,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SG_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SG_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SG_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 1,
+                    "visa_free_count": 192
+                }
+            }
+        },
+        {
+            "code": "SK",
+            "country": "Slovakia",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 182,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SK_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SK_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SK_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 7,
+                    "visa_free_count": 182
+                }
+            }
+        },
+        {
+            "code": "SI",
+            "country": "Slovenia",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 182,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SI_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SI_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SI_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 7,
+                    "visa_free_count": 182
+                }
+            }
+        },
+        {
+            "code": "SB",
+            "country": "Solomon Islands",
+            "has_data": true,
+            "region": "OCEANIA",
+            "visa_free_count": 132,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SB_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SB_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SB_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 32,
+                    "visa_free_count": 132
+                }
+            }
+        },
+        {
+            "code": "SO",
+            "country": "Somalia",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 32,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SO_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SO_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SO_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 98,
+                    "visa_free_count": 32
+                }
+            }
+        },
+        {
+            "code": "ZA",
+            "country": "South Africa",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 100,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ZA_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ZA_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ZA_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 47,
+                    "visa_free_count": 100
+                }
+            }
+        },
+        {
+            "code": "KR",
+            "country": "South Korea",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 187,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KR_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KR_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KR_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 2,
+                    "visa_free_count": 187
+                }
+            }
+        },
+        {
+            "code": "SS",
+            "country": "South Sudan",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 41,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SS_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SS_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SS_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 93,
+                    "visa_free_count": 41
+                }
+            }
+        },
+        {
+            "code": "ES",
+            "country": "Spain",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 185,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ES_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ES_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ES_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 4,
+                    "visa_free_count": 185
+                }
+            }
+        },
+        {
+            "code": "LK",
+            "country": "Sri Lanka",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 39,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LK_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LK_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LK_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 94,
+                    "visa_free_count": 39
+                }
+            }
+        },
+        {
+            "code": "SH",
+            "country": "St. Helena",
+            "has_data": false,
+            "region": "AFRICA",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SH_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SH_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SH_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "KN",
+            "country": "St. Kitts and Nevis",
+            "has_data": true,
+            "region": "CARIBBEAN",
+            "visa_free_count": 157,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KN_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KN_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/KN_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 19,
+                    "visa_free_count": 157
+                }
+            }
+        },
+        {
+            "code": "LC",
+            "country": "St. Lucia",
+            "has_data": true,
+            "region": "CARIBBEAN",
+            "visa_free_count": 144,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LC_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LC_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LC_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 27,
+                    "visa_free_count": 144
+                }
+            }
+        },
+        {
+            "code": "MF",
+            "country": "St. Maarten",
+            "has_data": false,
+            "region": "CARIBBEAN",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MF_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MF_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MF_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "VC",
+            "country": "St. Vincent and the Grenadines",
+            "has_data": true,
+            "region": "CARIBBEAN",
+            "visa_free_count": 157,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VC_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VC_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VC_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 19,
+                    "visa_free_count": 157
+                }
+            }
+        },
+        {
+            "code": "SD",
+            "country": "Sudan",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 41,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SD_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SD_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SD_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 93,
+                    "visa_free_count": 41
+                }
+            }
+        },
+        {
+            "code": "SR",
+            "country": "Suriname",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 75,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SR_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SR_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SR_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 61,
+                    "visa_free_count": 75
+                }
+            }
+        },
+        {
+            "code": "SZ",
+            "country": "eSwatini",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 71,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SZ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SZ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SZ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 64,
+                    "visa_free_count": 71
+                }
+            }
+        },
+        {
+            "code": "SE",
+            "country": "Sweden",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 186,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SE_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SE_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SE_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 3,
+                    "visa_free_count": 186
+                }
+            }
+        },
+        {
+            "code": "CH",
+            "country": "Switzerland",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 185,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CH_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CH_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/CH_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 4,
+                    "visa_free_count": 185
+                }
+            }
+        },
+        {
+            "code": "SY",
+            "country": "Syria",
+            "has_data": true,
+            "region": "MIDDLE EAST",
+            "visa_free_count": 26,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SY_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SY_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SY_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 102,
+                    "visa_free_count": 26
+                }
+            }
+        },
+        {
+            "code": "TW",
+            "country": "Taiwan (Chinese Taipei)",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 134,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TW_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TW_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TW_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 31,
+                    "visa_free_count": 134
+                }
+            }
+        },
+        {
+            "code": "TJ",
+            "country": "Tajikistan",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 53,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TJ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TJ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TJ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 81,
+                    "visa_free_count": 53
+                }
+            }
+        },
+        {
+            "code": "TZ",
+            "country": "Tanzania",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 68,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TZ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TZ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TZ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 67,
+                    "visa_free_count": 68
+                }
+            }
+        },
+        {
+            "code": "TH",
+            "country": "Thailand",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 76,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TH_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TH_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TH_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 60,
+                    "visa_free_count": 76
+                }
+            }
+        },
+        {
+            "code": "TL",
+            "country": "Timor-Leste",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 92,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TL_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TL_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TL_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 50,
+                    "visa_free_count": 92
+                }
+            }
+        },
+        {
+            "code": "TG",
+            "country": "Togo",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 57,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TG_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TG_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TG_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 77,
+                    "visa_free_count": 57
+                }
+            }
+        },
+        {
+            "code": "TO",
+            "country": "Tonga",
+            "has_data": true,
+            "region": "OCEANIA",
+            "visa_free_count": 127,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TO_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TO_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TO_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 36,
+                    "visa_free_count": 127
+                }
+            }
+        },
+        {
+            "code": "TT",
+            "country": "Trinidad and Tobago",
+            "has_data": true,
+            "region": "CARIBBEAN",
+            "visa_free_count": 145,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TT_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TT_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TT_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 26,
+                    "visa_free_count": 145
+                }
+            }
+        },
+        {
+            "code": "TN",
+            "country": "Tunisia",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 66,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TN_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TN_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TN_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 69,
+                    "visa_free_count": 66
+                }
+            }
+        },
+        {
+            "code": "TR",
+            "country": "Türkiye",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 113,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TR_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TR_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TR_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 45,
+                    "visa_free_count": 113
+                }
+            }
+        },
+        {
+            "code": "TM",
+            "country": "Turkmenistan",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 45,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TM_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TM_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TM_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 89,
+                    "visa_free_count": 45
+                }
+            }
+        },
+        {
+            "code": "TC",
+            "country": "Turks and Caicos Islands",
+            "has_data": false,
+            "region": "CARIBBEAN",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TC_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TC_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TC_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "TV",
+            "country": "Tuvalu",
+            "has_data": true,
+            "region": "OCEANIA",
+            "visa_free_count": 125,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TV_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TV_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/TV_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 38,
+                    "visa_free_count": 125
+                }
+            }
+        },
+        {
+            "code": "UG",
+            "country": "Uganda",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 65,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/UG_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/UG_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/UG_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 70,
+                    "visa_free_count": 65
+                }
+            }
+        },
+        {
+            "code": "UA",
+            "country": "Ukraine",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 142,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/UA_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/UA_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/UA_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 28,
+                    "visa_free_count": 142
+                }
+            }
+        },
+        {
+            "code": "AE",
+            "country": "United Arab Emirates",
+            "has_data": true,
+            "region": "MIDDLE EAST",
+            "visa_free_count": 187,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AE_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AE_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AE_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 2,
+                    "visa_free_count": 187
+                }
+            }
+        },
+        {
+            "code": "GB",
+            "country": "United Kingdom",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 183,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GB_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GB_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GB_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 6,
+                    "visa_free_count": 183
+                }
+            }
+        },
+        {
+            "code": "US",
+            "country": "United States",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 179,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/US_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/US_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/US_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 10,
+                    "visa_free_count": 179
+                }
+            }
+        },
+        {
+            "code": "UY",
+            "country": "Uruguay",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 155,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/UY_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/UY_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/UY_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 21,
+                    "visa_free_count": 155
+                }
+            }
+        },
+        {
+            "code": "UZ",
+            "country": "Uzbekistan",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 59,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/UZ_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/UZ_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/UZ_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 75,
+                    "visa_free_count": 59
+                }
+            }
+        },
+        {
+            "code": "VU",
+            "country": "Vanuatu",
+            "has_data": true,
+            "region": "OCEANIA",
+            "visa_free_count": 87,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VU_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VU_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VU_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 52,
+                    "visa_free_count": 87
+                }
+            }
+        },
+        {
+            "code": "VE",
+            "country": "Venezuela",
+            "has_data": true,
+            "region": "AMERICAS",
+            "visa_free_count": 116,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VE_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VE_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VE_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 43,
+                    "visa_free_count": 116
+                }
+            }
+        },
+        {
+            "code": "VN",
+            "country": "Vietnam",
+            "has_data": true,
+            "region": "ASIA",
+            "visa_free_count": 48,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VN_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VN_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VN_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 86,
+                    "visa_free_count": 48
+                }
+            }
+        },
+        {
+            "code": "VG",
+            "country": "British Virgin Islands",
+            "has_data": false,
+            "region": "CARIBBEAN",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VG_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VG_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VG_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "VI",
+            "country": "US Virgin Islands",
+            "has_data": false,
+            "region": "CARIBBEAN",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VI_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VI_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VI_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "YE",
+            "country": "Yemen",
+            "has_data": true,
+            "region": "MIDDLE EAST",
+            "visa_free_count": 31,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/YE_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/YE_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/YE_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 99,
+                    "visa_free_count": 31
+                }
+            }
+        },
+        {
+            "code": "ZM",
+            "country": "Zambia",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 64,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ZM_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ZM_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ZM_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 71,
+                    "visa_free_count": 64
+                }
+            }
+        },
+        {
+            "code": "ZW",
+            "country": "Zimbabwe",
+            "has_data": true,
+            "region": "AFRICA",
+            "visa_free_count": 61,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ZW_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ZW_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/ZW_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 74,
+                    "visa_free_count": 61
+                }
+            }
+        },
+        {
+            "code": "LI",
+            "country": "Liechtenstein",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 180,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LI_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LI_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/LI_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 9,
+                    "visa_free_count": 180
+                }
+            }
+        },
+        {
+            "code": "MC",
+            "country": "Monaco",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 176,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MC_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MC_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/MC_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 1
+            },
+            "data": {
+                "2026": {
+                    "rank": 12,
+                    "visa_free_count": 176
+                }
+            }
+        },
+        {
+            "code": "SM",
+            "country": "San Marino",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 166,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SM_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SM_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/SM_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 16,
+                    "visa_free_count": 166
+                }
+            }
+        },
+        {
+            "code": "VA",
+            "country": "Vatican City",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 151,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VA_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VA_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/VA_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 23,
+                    "visa_free_count": 151
+                }
+            }
+        },
+        {
+            "code": "AD",
+            "country": "Andorra",
+            "has_data": true,
+            "region": "EUROPE",
+            "visa_free_count": 169,
+            "openness": 22.61,
+            "is_schengen": true,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AD_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AD_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/AD_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 14,
+                    "visa_free_count": 169
+                }
+            }
+        },
+        {
+            "code": "PS",
+            "country": "Palestinian Territory",
+            "has_data": true,
+            "region": "MIDDLE EAST",
+            "visa_free_count": 38,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PS_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PS_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/PS_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": {
+                "2026": {
+                    "rank": 95,
+                    "visa_free_count": 38
+                }
+            }
+        },
+        {
+            "code": "FO",
+            "country": "Faroe Islands",
+            "has_data": false,
+            "region": "EUROPE",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FO_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FO_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/FO_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        },
+        {
+            "code": "GL",
+            "country": "Greenland",
+            "has_data": false,
+            "region": "EUROPE",
+            "visa_free_count": 0,
+            "openness": 22.61,
+            "is_schengen": false,
+            "visa_free_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GL_visa_free.pdf",
+            "visa_required_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GL_visa_required.pdf",
+            "visa_full_url": "https://cdn.henleyglobal.com/storage/app/media/HPI/GL_visa_full.pdf",
+            "flags": {
+                "is_cbi": 0,
+                "is_rbi": 0
+            },
+            "data": []
+        }
+    ]
+}
